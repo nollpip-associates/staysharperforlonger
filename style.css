@@ -1,0 +1,280 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.7;
+  color: #1f2933;
+  background: #f8f6f2;
+}
+
+h1, h2, h3 {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+header {
+  background: #f8f6f2;
+  border-bottom: 1px solid #e5e0d8;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.1rem 2rem;
+}
+
+.logo {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  color: #2d4a3e;
+  text-transform: uppercase;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1.8rem;
+}
+
+nav a {
+  color: #3d4f47;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.92rem;
+}
+
+nav a:hover {
+  color: #2d4a3e;
+}
+
+.hero {
+  background: #f8f6f2;
+  padding: 4rem 2rem 3rem;
+}
+
+.hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.eyebrow {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6b7c6e;
+  margin-top: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  color: #1f3a30;
+  margin-bottom: 1rem;
+}
+
+.tagline {
+  font-size: 1.15rem;
+  color: #374151;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.vision {
+  font-style: italic;
+  color: #4b5563;
+  margin-bottom: 1.75rem;
+}
+
+.cta-button {
+  display: inline-block;
+  background: #2d4a3e;
+  color: white;
+  padding: 0.85rem 1.6rem;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 2px;
+  font-size: 0.95rem;
+}
+
+.cta-button:hover {
+  background: #1f3329;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  object-fit: cover;
+  max-height: 420px;
+}
+
+.section {
+  padding: 4.5rem 2rem;
+}
+
+.section.alt {
+  background: #ffffff;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 2.1rem;
+  margin-bottom: 1.25rem;
+  color: #1f3a30;
+}
+
+p {
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+}
+
+.image-container {
+  margin: 2rem 0;
+}
+
+.feature-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 2px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+  max-height: 360px;
+  object-fit: cover;
+}
+
+.pillars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem 2.5rem;
+  margin: 2.5rem 0 1.5rem;
+}
+
+.pillar {
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
+.pillar h3 {
+  color: #2d4a3e;
+  margin-bottom: 0.5rem;
+  font-size: 1.4rem;
+  border-bottom: 2px solid #c5d5cc;
+  padding-bottom: 0.35rem;
+  display: inline-block;
+}
+
+.framework-note {
+  margin-top: 1.5rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.75rem;
+  margin-top: 1.5rem;
+}
+
+.value {
+  background: #f8f6f2;
+  padding: 1.5rem;
+  border-radius: 2px;
+  border-left: 3px solid #2d4a3e;
+}
+
+.value h3 {
+  color: #1f3a30;
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+
+.substack-link {
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: #2d4a3e;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid #2d4a3e;
+}
+
+.substack-link:hover {
+  opacity: 0.8;
+}
+
+.contact {
+  background: #2d4a3e;
+  color: #f8f6f2;
+  text-align: left;
+}
+
+.contact h2 {
+  color: #f8f6f2;
+}
+
+.email a {
+  color: #e8f0eb;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.email a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background: #1f3329;
+  color: #b8c5bc;
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.88rem;
+}
+
+footer p {
+  margin-bottom: 0.35rem;
+}
+
+@media (max-width: 800px) {
+  .hero-inner,
+  .pillars,
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  nav {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+}
